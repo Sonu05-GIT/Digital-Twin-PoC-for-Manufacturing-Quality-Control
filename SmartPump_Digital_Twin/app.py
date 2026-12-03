@@ -6,8 +6,6 @@ from simulator import generate_sensor_data
 from anomaly import detect_anomaly
 from kpi import calculate_kpis
 
-
-# Page configuration
 st.set_page_config(
     page_title="SmartPump Digital Twin",
     page_icon="🏭",
